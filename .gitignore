@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+*.log
+*.swp
+*.swo
+*~
+.env
+.env.*
+*.env
+*.secret
+*.key
+sub2api.json
+auth.json

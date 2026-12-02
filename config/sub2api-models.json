@@ -1,0 +1,12 @@
+{
+  "allow": [
+    "deepseek-v4.1-flash-1017",
+    "gpt-6.2-sol",
+    "gpt-6.2-astra",
+    "claude-opus-5-5",
+    "claude-sonnet-5-5",
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-4-carbon"
+  ]
+}
